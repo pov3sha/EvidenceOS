@@ -1,9 +1,8 @@
 """Unit and failure-injection tests for Evidence OS core, Ollama gateway, caching, and worker recovery."""
 from __future__ import annotations
 
-import asyncio
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
 import pytest
 from sqlalchemy import update
@@ -124,7 +123,7 @@ async def test_failure_injection_worker_crash_stale_lock_recovery_and_dead_lette
     assert claimed is not None and claimed.id == job.id and claimed.status == "running" and claimed.attempts == 1
 
     # Simulate worker crash: backdate heartbeat past stale threshold
-    stale_time = datetime.now(timezone.utc) - timedelta(seconds=600)
+    stale_time = datetime.now(UTC) - timedelta(seconds=600)
     await db_session.execute(update(IngestionJob).where(IngestionJob.id == job.id).values(heartbeat_at=stale_time))
     await db_session.commit()
 

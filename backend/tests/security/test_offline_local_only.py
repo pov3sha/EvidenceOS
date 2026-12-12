@@ -6,7 +6,6 @@ import socket
 
 import pytest
 
-from app.core.interfaces import ChatMessage
 from app.inference.ollama_gateway import OllamaGateway
 
 

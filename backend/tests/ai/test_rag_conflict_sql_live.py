@@ -51,18 +51,18 @@ async def test_live_e2e_rag_citations_abstention_conflicts_and_sql(api_client, d
 
     # 1. Upload two policies with a deliberate seeded numeric conflict (home office stipend $750 vs $1,200)
     doc1_bytes = (
-        "# Remote Work Policy 2025\n\n"
-        "## Home Office Stipend\n"
-        "All full-time remote employees must receive an annual home office equipment stipend of $750 USD.\n\n"
-        "## Security Breach Reporting\n"
-        "Employees must report suspected security incidents to the Security Operations Center within 24 hours.\n"
-    ).encode("utf-8")
+        b"# Remote Work Policy 2025\n\n"
+        b"## Home Office Stipend\n"
+        b"All full-time remote employees must receive an annual home office equipment stipend of $750 USD.\n\n"
+        b"## Security Breach Reporting\n"
+        b"Employees must report suspected security incidents to the Security Operations Center within 24 hours.\n"
+    )
 
     doc2_bytes = (
-        "# Global Employee Handbook Addendum\n\n"
-        "## Home Office Stipend\n"
-        "All full-time remote employees must receive an annual home office equipment stipend of $1200 USD.\n"
-    ).encode("utf-8")
+        b"# Global Employee Handbook Addendum\n\n"
+        b"## Home Office Stipend\n"
+        b"All full-time remote employees must receive an annual home office equipment stipend of $1200 USD.\n"
+    )
 
     r1 = await api_client.post(
         f"/api/v1/workspaces/{ws_id}/documents",
