@@ -1,0 +1,60 @@
+{
+  "timestamp_utc": "20261211T183245Z",
+  "chunks_indexed": 10000,
+  "hardware": {
+    "os": "Darwin",
+    "arch": "arm64",
+    "cpu_cores": 10,
+    "ram_gb": 16.0,
+    "tier": "B"
+  },
+  "ollama_version": "0.33.3",
+  "model_digests": {
+    "gemma4:e2b": "b37049369adfe3d2",
+    "qwen3.5:4b": "d8b0f5e9760cd168",
+    "hf.co/Mungert/Qwen3-Reranker-0.6B-GGUF:Q8_0": "243c1b90a43d3f14",
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81f"
+  },
+  "first_stage_retrieval": {
+    "c1": {
+      "concurrency": 1,
+      "queries": 50,
+      "first_stage_p50_ms": 96.91,
+      "first_stage_p95_ms": 161.08,
+      "embed_p95_ms": 113.22,
+      "bm25_p95_ms": 36.6,
+      "vector_p95_ms": 54.64,
+      "rrf_p95_ms": 0.2
+    },
+    "c5": {
+      "concurrency": 5,
+      "queries": 25,
+      "first_stage_p50_ms": 430.41,
+      "first_stage_p95_ms": 483.57,
+      "embed_p95_ms": 460.13,
+      "bm25_p95_ms": 18.83,
+      "vector_p95_ms": 30.35,
+      "rrf_p95_ms": 0.13
+    },
+    "c10": {
+      "concurrency": 10,
+      "queries": 25,
+      "first_stage_p50_ms": 833.98,
+      "first_stage_p95_ms": 880.16,
+      "embed_p95_ms": 864.36,
+      "bm25_p95_ms": 13.52,
+      "vector_p95_ms": 21.83,
+      "rrf_p95_ms": 0.14
+    }
+  },
+  "end_to_end_stages": {
+    "samples": 5,
+    "rerank_p50_ms": 1902.06,
+    "rerank_p95_ms": 2686.72,
+    "ttft_p50_ms": 1526.37,
+    "ttft_p95_ms": 5453.11,
+    "generation_p95_ms": 9662.06,
+    "verification_p95_ms": 16494.81,
+    "verified_answer_total_p95_ms": 26988.0
+  }
+}

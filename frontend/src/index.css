@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "@fontsource-variable/newsreader";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+/* The Reading Room — Custom Design Tokens using light-dark() & <meta name="color-scheme"> */
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  --paper: light-dark(#f6f3ee, #141413);
+  --paper-elevated: light-dark(#fcfaf7, #1c1b19);
+  --paper-sunken: light-dark(#ece6dc, #0e0e0d);
+  --ink: light-dark(#1c1b19, #f0ece4);
+  --ink-muted: light-dark(#5f6670, #9fa6b0);
+  --charcoal: light-dark(#141413, #0c0c0b);
+  --border: light-dark(#dcd5c9, #2c2a26);
+  --border-strong: light-dark(#c4baa9, #423f38);
+  --ochre: light-dark(#8b5810, #e3a74c);
+  --ochre-bg: light-dark(#f6ebd6, #2d2211);
+  --oxblood: light-dark(#8c2626, #e88484);
+  --oxblood-bg: light-dark(#f9e4e4, #331919);
+  --sage: light-dark(#245a3e, #6fc797);
+  --sage-bg: light-dark(#e2f0e8, #152c20);
+  --focus-ring: light-dark(#8b5810, #e3a74c);
+
+  --font-serif: "Newsreader Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter Variable", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-reading {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  line-height: 1.72;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Native <dialog> scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: rgba(20, 20, 19, 0.55);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.rr-transition {
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, opacity 180ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rr-transition {
+    transition: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}

@@ -1,0 +1,40 @@
+# Environments & secrets (never commit real credentials, keys, or private certs)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+*.cert
+id_rsa*
+id_ed25519*
+*credentials*.json
+*secret*.json
+
+# Python
+backend/.venv/
+backend/data/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime data, databases, logs & backups
+data/
+backups/
+*.dump
+*.sqlite*
+*.db
+*.tar.gz
+*.log
+.DS_Store
+

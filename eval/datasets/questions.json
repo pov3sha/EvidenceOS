@@ -1,0 +1,4628 @@
+[
+  {
+    "id": "q_0001",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Remote Work and Stipend Policy 2025 specify regarding Home Office Stipend?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$750 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0002",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for home office stipend?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$750 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0003",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for home office stipend (Global).",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$750 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0004",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Remote Work and Stipend Policy 2025: how does home office stipend apply to employees?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$750 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0005",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Home Office Stipend under Remote Work and Stipend Policy 2025.",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$750 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0006",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Remote Work and Stipend Policy 2025 specify regarding Core Collaboration Hours?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Core Collaboration Hours"
+    ],
+    "reference_fact": "10:00 AM to 3:00 PM hub timezone",
+    "expected_quote_substring": "Remote employees must maintain core availability between 10:00 AM and 3:00 PM in",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0007",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for core collaboration hours?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Core Collaboration Hours"
+    ],
+    "reference_fact": "10:00 AM to 3:00 PM hub timezone",
+    "expected_quote_substring": "Remote employees must maintain core availability between 10:00 AM and 3:00 PM in",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0008",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for core collaboration hours (Global).",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Core Collaboration Hours"
+    ],
+    "reference_fact": "10:00 AM to 3:00 PM hub timezone",
+    "expected_quote_substring": "Remote employees must maintain core availability between 10:00 AM and 3:00 PM in",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0009",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Remote Work and Stipend Policy 2025: how does core collaboration hours apply to employees?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Core Collaboration Hours"
+    ],
+    "reference_fact": "10:00 AM to 3:00 PM hub timezone",
+    "expected_quote_substring": "Remote employees must maintain core availability between 10:00 AM and 3:00 PM in",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0010",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Core Collaboration Hours under Remote Work and Stipend Policy 2025.",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Core Collaboration Hours"
+    ],
+    "reference_fact": "10:00 AM to 3:00 PM hub timezone",
+    "expected_quote_substring": "Remote employees must maintain core availability between 10:00 AM and 3:00 PM in",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0011",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Remote Work and Stipend Policy 2025 specify regarding Internet Reimbursement?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Internet Reimbursement"
+    ],
+    "reference_fact": "$85 per month broadband reimbursement",
+    "expected_quote_substring": "Employees working remotely at least three days per week may claim up to $85 per ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0012",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for internet reimbursement?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Internet Reimbursement"
+    ],
+    "reference_fact": "$85 per month broadband reimbursement",
+    "expected_quote_substring": "Employees working remotely at least three days per week may claim up to $85 per ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0013",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for internet reimbursement (Global).",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Internet Reimbursement"
+    ],
+    "reference_fact": "$85 per month broadband reimbursement",
+    "expected_quote_substring": "Employees working remotely at least three days per week may claim up to $85 per ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0014",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Remote Work and Stipend Policy 2025: how does internet reimbursement apply to employees?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Internet Reimbursement"
+    ],
+    "reference_fact": "$85 per month broadband reimbursement",
+    "expected_quote_substring": "Employees working remotely at least three days per week may claim up to $85 per ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0015",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Internet Reimbursement under Remote Work and Stipend Policy 2025.",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "Internet Reimbursement"
+    ],
+    "reference_fact": "$85 per month broadband reimbursement",
+    "expected_quote_substring": "Employees working remotely at least three days per week may claim up to $85 per ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0016",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Remote Work and Stipend Policy 2025 specify regarding International Remote Limit?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "International Remote Limit"
+    ],
+    "reference_fact": "20 business days per calendar year",
+    "expected_quote_substring": "Temporary remote work outside an employee's country of employment must not excee",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0017",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for international remote limit?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "International Remote Limit"
+    ],
+    "reference_fact": "20 business days per calendar year",
+    "expected_quote_substring": "Temporary remote work outside an employee's country of employment must not excee",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0018",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for international remote limit (Global).",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "International Remote Limit"
+    ],
+    "reference_fact": "20 business days per calendar year",
+    "expected_quote_substring": "Temporary remote work outside an employee's country of employment must not excee",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0019",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Remote Work and Stipend Policy 2025: how does international remote limit apply to employees?",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "International Remote Limit"
+    ],
+    "reference_fact": "20 business days per calendar year",
+    "expected_quote_substring": "Temporary remote work outside an employee's country of employment must not excee",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0020",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in International Remote Limit under Remote Work and Stipend Policy 2025.",
+    "gold_doc_slugs": [
+      "remote_work_2025"
+    ],
+    "gold_headings": [
+      "International Remote Limit"
+    ],
+    "reference_fact": "20 business days per calendar year",
+    "expected_quote_substring": "Temporary remote work outside an employee's country of employment must not excee",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0021",
+    "split": "tuning",
+    "category": "conflicting",
+    "answerable": true,
+    "question": "What does the Global Employee Handbook Addendum 2026 specify regarding Home Office Stipend?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$1200 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0022",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for home office stipend?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$1200 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0023",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for home office stipend (Global).",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$1200 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0024",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Global Employee Handbook Addendum 2026: how does home office stipend apply to employees?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$1200 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0025",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Home Office Stipend under Global Employee Handbook Addendum 2026.",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Home Office Stipend"
+    ],
+    "reference_fact": "$1200 USD annual home office stipend",
+    "expected_quote_substring": "All full-time remote employees must receive an annual home office equipment stip",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0026",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Global Employee Handbook Addendum 2026 specify regarding Ergonomic Desk Approval?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Ergonomic Desk Approval"
+    ],
+    "reference_fact": "$600 threshold with Facilities Manager pre-approval",
+    "expected_quote_substring": "Standing desks above $600 require written pre-approval from the Facilities Manag",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0027",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for ergonomic desk approval?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Ergonomic Desk Approval"
+    ],
+    "reference_fact": "$600 threshold with Facilities Manager pre-approval",
+    "expected_quote_substring": "Standing desks above $600 require written pre-approval from the Facilities Manag",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0028",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for ergonomic desk approval (Global).",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Ergonomic Desk Approval"
+    ],
+    "reference_fact": "$600 threshold with Facilities Manager pre-approval",
+    "expected_quote_substring": "Standing desks above $600 require written pre-approval from the Facilities Manag",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0029",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Global Employee Handbook Addendum 2026: how does ergonomic desk approval apply to employees?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Ergonomic Desk Approval"
+    ],
+    "reference_fact": "$600 threshold with Facilities Manager pre-approval",
+    "expected_quote_substring": "Standing desks above $600 require written pre-approval from the Facilities Manag",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0030",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Ergonomic Desk Approval under Global Employee Handbook Addendum 2026.",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "Ergonomic Desk Approval"
+    ],
+    "reference_fact": "$600 threshold with Facilities Manager pre-approval",
+    "expected_quote_substring": "Standing desks above $600 require written pre-approval from the Facilities Manag",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0031",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Global Employee Handbook Addendum 2026 specify regarding New Hire Laptop Refresh?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "New Hire Laptop Refresh"
+    ],
+    "reference_fact": "36 months laptop refresh cycle",
+    "expected_quote_substring": "Corporate laptops must be refreshed every 36 months unless damaged earlier.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0032",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for new hire laptop refresh?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "New Hire Laptop Refresh"
+    ],
+    "reference_fact": "36 months laptop refresh cycle",
+    "expected_quote_substring": "Corporate laptops must be refreshed every 36 months unless damaged earlier.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0033",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for new hire laptop refresh (Global).",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "New Hire Laptop Refresh"
+    ],
+    "reference_fact": "36 months laptop refresh cycle",
+    "expected_quote_substring": "Corporate laptops must be refreshed every 36 months unless damaged earlier.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0034",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Global Employee Handbook Addendum 2026: how does new hire laptop refresh apply to employees?",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "New Hire Laptop Refresh"
+    ],
+    "reference_fact": "36 months laptop refresh cycle",
+    "expected_quote_substring": "Corporate laptops must be refreshed every 36 months unless damaged earlier.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0035",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in New Hire Laptop Refresh under Global Employee Handbook Addendum 2026.",
+    "gold_doc_slugs": [
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [
+      "New Hire Laptop Refresh"
+    ],
+    "reference_fact": "36 months laptop refresh cycle",
+    "expected_quote_substring": "Corporate laptops must be refreshed every 36 months unless damaged earlier.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0036",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Information Security Incident Response Policy specify regarding Internal Incident Reporting?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "24 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents or lost devices to the Securi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0037",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for internal incident reporting?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "24 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents or lost devices to the Securi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0038",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for internal incident reporting (Global).",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "24 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents or lost devices to the Securi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0039",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Information Security Incident Response Policy: how does internal incident reporting apply to employees?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "24 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents or lost devices to the Securi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0040",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Internal Incident Reporting under Information Security Incident Response Policy.",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "24 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents or lost devices to the Securi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0041",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Information Security Incident Response Policy specify regarding Regulatory Breach Notification?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Regulatory Breach Notification"
+    ],
+    "reference_fact": "72 hours EU breach notification",
+    "expected_quote_substring": "Confirmed personal data breaches affecting EU residents must be notified to the ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0042",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for regulatory breach notification?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Regulatory Breach Notification"
+    ],
+    "reference_fact": "72 hours EU breach notification",
+    "expected_quote_substring": "Confirmed personal data breaches affecting EU residents must be notified to the ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0043",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for regulatory breach notification (Global).",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Regulatory Breach Notification"
+    ],
+    "reference_fact": "72 hours EU breach notification",
+    "expected_quote_substring": "Confirmed personal data breaches affecting EU residents must be notified to the ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0044",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Information Security Incident Response Policy: how does regulatory breach notification apply to employees?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Regulatory Breach Notification"
+    ],
+    "reference_fact": "72 hours EU breach notification",
+    "expected_quote_substring": "Confirmed personal data breaches affecting EU residents must be notified to the ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0045",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Regulatory Breach Notification under Information Security Incident Response Policy.",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Regulatory Breach Notification"
+    ],
+    "reference_fact": "72 hours EU breach notification",
+    "expected_quote_substring": "Confirmed personal data breaches affecting EU residents must be notified to the ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0046",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Information Security Incident Response Policy specify regarding Severity One Triage?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Severity One Triage"
+    ],
+    "reference_fact": "15 minutes Severity 1 commander assignment",
+    "expected_quote_substring": "Severity 1 production outages require an incident commander assignment within 15",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0047",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for severity one triage?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Severity One Triage"
+    ],
+    "reference_fact": "15 minutes Severity 1 commander assignment",
+    "expected_quote_substring": "Severity 1 production outages require an incident commander assignment within 15",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0048",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for severity one triage (Global).",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Severity One Triage"
+    ],
+    "reference_fact": "15 minutes Severity 1 commander assignment",
+    "expected_quote_substring": "Severity 1 production outages require an incident commander assignment within 15",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0049",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Information Security Incident Response Policy: how does severity one triage apply to employees?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Severity One Triage"
+    ],
+    "reference_fact": "15 minutes Severity 1 commander assignment",
+    "expected_quote_substring": "Severity 1 production outages require an incident commander assignment within 15",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0050",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Severity One Triage under Information Security Incident Response Policy.",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Severity One Triage"
+    ],
+    "reference_fact": "15 minutes Severity 1 commander assignment",
+    "expected_quote_substring": "Severity 1 production outages require an incident commander assignment within 15",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0051",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Information Security Incident Response Policy specify regarding Postmortem Deadline?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Postmortem Deadline"
+    ],
+    "reference_fact": "5 business days postmortem deadline",
+    "expected_quote_substring": "Blameless root-cause postmortems for Severity 1 and Severity 2 incidents must be",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0052",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for postmortem deadline?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Postmortem Deadline"
+    ],
+    "reference_fact": "5 business days postmortem deadline",
+    "expected_quote_substring": "Blameless root-cause postmortems for Severity 1 and Severity 2 incidents must be",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0053",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for postmortem deadline (Global).",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Postmortem Deadline"
+    ],
+    "reference_fact": "5 business days postmortem deadline",
+    "expected_quote_substring": "Blameless root-cause postmortems for Severity 1 and Severity 2 incidents must be",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0054",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Information Security Incident Response Policy: how does postmortem deadline apply to employees?",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Postmortem Deadline"
+    ],
+    "reference_fact": "5 business days postmortem deadline",
+    "expected_quote_substring": "Blameless root-cause postmortems for Severity 1 and Severity 2 incidents must be",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0055",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Postmortem Deadline under Information Security Incident Response Policy.",
+    "gold_doc_slugs": [
+      "incident_response_policy"
+    ],
+    "gold_headings": [
+      "Postmortem Deadline"
+    ],
+    "reference_fact": "5 business days postmortem deadline",
+    "expected_quote_substring": "Blameless root-cause postmortems for Severity 1 and Severity 2 incidents must be",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0056",
+    "split": "test",
+    "category": "conflicting",
+    "answerable": true,
+    "question": "What does the Third-Party Security Reporting Standard specify regarding Internal Incident Reporting?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "4 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents to the Security Operations Ce",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0057",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for internal incident reporting?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "4 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents to the Security Operations Ce",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0058",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for internal incident reporting (Global).",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "4 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents to the Security Operations Ce",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0059",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Third-Party Security Reporting Standard: how does internal incident reporting apply to employees?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "4 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents to the Security Operations Ce",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0060",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Internal Incident Reporting under Third-Party Security Reporting Standard.",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Internal Incident Reporting"
+    ],
+    "reference_fact": "4 hours internal SOC reporting",
+    "expected_quote_substring": "Employees must report suspected security incidents to the Security Operations Ce",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0061",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Third-Party Security Reporting Standard specify regarding Vendor Pen-Test Cadence?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Vendor Pen-Test Cadence"
+    ],
+    "reference_fact": "12 months Tier-1 vendor pen-test",
+    "expected_quote_substring": "Critical Tier-1 SaaS vendors must submit an independent penetration test report ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0062",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for vendor pen-test cadence?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Vendor Pen-Test Cadence"
+    ],
+    "reference_fact": "12 months Tier-1 vendor pen-test",
+    "expected_quote_substring": "Critical Tier-1 SaaS vendors must submit an independent penetration test report ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0063",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for vendor pen-test cadence (Global).",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Vendor Pen-Test Cadence"
+    ],
+    "reference_fact": "12 months Tier-1 vendor pen-test",
+    "expected_quote_substring": "Critical Tier-1 SaaS vendors must submit an independent penetration test report ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0064",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Third-Party Security Reporting Standard: how does vendor pen-test cadence apply to employees?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Vendor Pen-Test Cadence"
+    ],
+    "reference_fact": "12 months Tier-1 vendor pen-test",
+    "expected_quote_substring": "Critical Tier-1 SaaS vendors must submit an independent penetration test report ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0065",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Vendor Pen-Test Cadence under Third-Party Security Reporting Standard.",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "Vendor Pen-Test Cadence"
+    ],
+    "reference_fact": "12 months Tier-1 vendor pen-test",
+    "expected_quote_substring": "Critical Tier-1 SaaS vendors must submit an independent penetration test report ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0066",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "What does the Third-Party Security Reporting Standard specify regarding USB Storage Ban?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "USB Storage Ban"
+    ],
+    "reference_fact": "Unencrypted USB devices prohibited",
+    "expected_quote_substring": "Employees must not connect unencrypted removable USB storage devices to company ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0067",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for usb storage ban?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "USB Storage Ban"
+    ],
+    "reference_fact": "Unencrypted USB devices prohibited",
+    "expected_quote_substring": "Employees must not connect unencrypted removable USB storage devices to company ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0068",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for usb storage ban (Global).",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "USB Storage Ban"
+    ],
+    "reference_fact": "Unencrypted USB devices prohibited",
+    "expected_quote_substring": "Employees must not connect unencrypted removable USB storage devices to company ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0069",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Third-Party Security Reporting Standard: how does usb storage ban apply to employees?",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "USB Storage Ban"
+    ],
+    "reference_fact": "Unencrypted USB devices prohibited",
+    "expected_quote_substring": "Employees must not connect unencrypted removable USB storage devices to company ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0070",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in USB Storage Ban under Third-Party Security Reporting Standard.",
+    "gold_doc_slugs": [
+      "security_contractor_standard"
+    ],
+    "gold_headings": [
+      "USB Storage Ban"
+    ],
+    "reference_fact": "Unencrypted USB devices prohibited",
+    "expected_quote_substring": "Employees must not connect unencrypted removable USB storage devices to company ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0071",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Enterprise Data Retention and Archival Schedule specify regarding Financial Audit Records?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Financial Audit Records"
+    ],
+    "reference_fact": "7 years financial audit retention",
+    "expected_quote_substring": "General ledger entries, tax filings, and invoices must be retained for 7 years b",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0072",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for financial audit records?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Financial Audit Records"
+    ],
+    "reference_fact": "7 years financial audit retention",
+    "expected_quote_substring": "General ledger entries, tax filings, and invoices must be retained for 7 years b",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0073",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for financial audit records (Global).",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Financial Audit Records"
+    ],
+    "reference_fact": "7 years financial audit retention",
+    "expected_quote_substring": "General ledger entries, tax filings, and invoices must be retained for 7 years b",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0074",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise Data Retention and Archival Schedule: how does financial audit records apply to employees?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Financial Audit Records"
+    ],
+    "reference_fact": "7 years financial audit retention",
+    "expected_quote_substring": "General ledger entries, tax filings, and invoices must be retained for 7 years b",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0075",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Financial Audit Records under Enterprise Data Retention and Archival Schedule.",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Financial Audit Records"
+    ],
+    "reference_fact": "7 years financial audit retention",
+    "expected_quote_substring": "General ledger entries, tax filings, and invoices must be retained for 7 years b",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0076",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Enterprise Data Retention and Archival Schedule specify regarding Application Access Logs?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Application Access Logs"
+    ],
+    "reference_fact": "365 days immutable audit logs",
+    "expected_quote_substring": "Authentication and API audit logs must be stored in immutable storage for 365 da",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0077",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for application access logs?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Application Access Logs"
+    ],
+    "reference_fact": "365 days immutable audit logs",
+    "expected_quote_substring": "Authentication and API audit logs must be stored in immutable storage for 365 da",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0078",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for application access logs (Global).",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Application Access Logs"
+    ],
+    "reference_fact": "365 days immutable audit logs",
+    "expected_quote_substring": "Authentication and API audit logs must be stored in immutable storage for 365 da",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0079",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise Data Retention and Archival Schedule: how does application access logs apply to employees?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Application Access Logs"
+    ],
+    "reference_fact": "365 days immutable audit logs",
+    "expected_quote_substring": "Authentication and API audit logs must be stored in immutable storage for 365 da",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0080",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Application Access Logs under Enterprise Data Retention and Archival Schedule.",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Application Access Logs"
+    ],
+    "reference_fact": "365 days immutable audit logs",
+    "expected_quote_substring": "Authentication and API audit logs must be stored in immutable storage for 365 da",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0081",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Enterprise Data Retention and Archival Schedule specify regarding Customer Support Tickets?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Customer Support Tickets"
+    ],
+    "reference_fact": "24 months support ticket retention",
+    "expected_quote_substring": "Closed customer support transcripts must be purged after 24 months unless subjec",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0082",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for customer support tickets?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Customer Support Tickets"
+    ],
+    "reference_fact": "24 months support ticket retention",
+    "expected_quote_substring": "Closed customer support transcripts must be purged after 24 months unless subjec",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0083",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for customer support tickets (Global).",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Customer Support Tickets"
+    ],
+    "reference_fact": "24 months support ticket retention",
+    "expected_quote_substring": "Closed customer support transcripts must be purged after 24 months unless subjec",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0084",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise Data Retention and Archival Schedule: how does customer support tickets apply to employees?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Customer Support Tickets"
+    ],
+    "reference_fact": "24 months support ticket retention",
+    "expected_quote_substring": "Closed customer support transcripts must be purged after 24 months unless subjec",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0085",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Customer Support Tickets under Enterprise Data Retention and Archival Schedule.",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Customer Support Tickets"
+    ],
+    "reference_fact": "24 months support ticket retention",
+    "expected_quote_substring": "Closed customer support transcripts must be purged after 24 months unless subjec",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0086",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Enterprise Data Retention and Archival Schedule specify regarding Legal Hold Exception?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Legal Hold Exception"
+    ],
+    "reference_fact": "Litigation Hold exempts automated deletion",
+    "expected_quote_substring": "Documents under an active Litigation Hold Notice are exempt from automated delet",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0087",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for legal hold exception?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Legal Hold Exception"
+    ],
+    "reference_fact": "Litigation Hold exempts automated deletion",
+    "expected_quote_substring": "Documents under an active Litigation Hold Notice are exempt from automated delet",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0088",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for legal hold exception (Global).",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Legal Hold Exception"
+    ],
+    "reference_fact": "Litigation Hold exempts automated deletion",
+    "expected_quote_substring": "Documents under an active Litigation Hold Notice are exempt from automated delet",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0089",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise Data Retention and Archival Schedule: how does legal hold exception apply to employees?",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Legal Hold Exception"
+    ],
+    "reference_fact": "Litigation Hold exempts automated deletion",
+    "expected_quote_substring": "Documents under an active Litigation Hold Notice are exempt from automated delet",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0090",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Legal Hold Exception under Enterprise Data Retention and Archival Schedule.",
+    "gold_doc_slugs": [
+      "data_retention_2025"
+    ],
+    "gold_headings": [
+      "Legal Hold Exception"
+    ],
+    "reference_fact": "Litigation Hold exempts automated deletion",
+    "expected_quote_substring": "Documents under an active Litigation Hold Notice are exempt from automated delet",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0091",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Corporate Travel and Expense Policy specify regarding Airfare Cabin Class?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Airfare Cabin Class"
+    ],
+    "reference_fact": "Economy class under 6 hours",
+    "expected_quote_substring": "Employees must book economy class for all flights under 6 hours in duration.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0092",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for airfare cabin class?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Airfare Cabin Class"
+    ],
+    "reference_fact": "Economy class under 6 hours",
+    "expected_quote_substring": "Employees must book economy class for all flights under 6 hours in duration.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0093",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for airfare cabin class (Global).",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Airfare Cabin Class"
+    ],
+    "reference_fact": "Economy class under 6 hours",
+    "expected_quote_substring": "Employees must book economy class for all flights under 6 hours in duration.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0094",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Corporate Travel and Expense Policy: how does airfare cabin class apply to employees?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Airfare Cabin Class"
+    ],
+    "reference_fact": "Economy class under 6 hours",
+    "expected_quote_substring": "Employees must book economy class for all flights under 6 hours in duration.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0095",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Airfare Cabin Class under Corporate Travel and Expense Policy.",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Airfare Cabin Class"
+    ],
+    "reference_fact": "Economy class under 6 hours",
+    "expected_quote_substring": "Employees must book economy class for all flights under 6 hours in duration.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0096",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Corporate Travel and Expense Policy specify regarding Long-Haul Exception?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Long-Haul Exception"
+    ],
+    "reference_fact": "Premium economy exception over 6 hours",
+    "expected_quote_substring": "As an exception to the economy airfare rule, flights exceeding 6 hours nonstop m",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0097",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for long-haul exception?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Long-Haul Exception"
+    ],
+    "reference_fact": "Premium economy exception over 6 hours",
+    "expected_quote_substring": "As an exception to the economy airfare rule, flights exceeding 6 hours nonstop m",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0098",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for long-haul exception (Global).",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Long-Haul Exception"
+    ],
+    "reference_fact": "Premium economy exception over 6 hours",
+    "expected_quote_substring": "As an exception to the economy airfare rule, flights exceeding 6 hours nonstop m",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0099",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Corporate Travel and Expense Policy: how does long-haul exception apply to employees?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Long-Haul Exception"
+    ],
+    "reference_fact": "Premium economy exception over 6 hours",
+    "expected_quote_substring": "As an exception to the economy airfare rule, flights exceeding 6 hours nonstop m",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0100",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Long-Haul Exception under Corporate Travel and Expense Policy.",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Long-Haul Exception"
+    ],
+    "reference_fact": "Premium economy exception over 6 hours",
+    "expected_quote_substring": "As an exception to the economy airfare rule, flights exceeding 6 hours nonstop m",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0101",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Corporate Travel and Expense Policy specify regarding Daily Meal Cap?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$95 per day domestic meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $95 per day includin",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0102",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for daily meal cap?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$95 per day domestic meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $95 per day includin",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0103",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for daily meal cap (Global).",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$95 per day domestic meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $95 per day includin",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0104",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Corporate Travel and Expense Policy: how does daily meal cap apply to employees?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$95 per day domestic meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $95 per day includin",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0105",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Daily Meal Cap under Corporate Travel and Expense Policy.",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$95 per day domestic meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $95 per day includin",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0106",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Corporate Travel and Expense Policy specify regarding Receipt Requirement?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Receipt Requirement"
+    ],
+    "reference_fact": "$25 USD itemized receipt threshold",
+    "expected_quote_substring": "Itemized receipts must be attached for every single expense exceeding $25 USD.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0107",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for receipt requirement?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Receipt Requirement"
+    ],
+    "reference_fact": "$25 USD itemized receipt threshold",
+    "expected_quote_substring": "Itemized receipts must be attached for every single expense exceeding $25 USD.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0108",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for receipt requirement (Global).",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Receipt Requirement"
+    ],
+    "reference_fact": "$25 USD itemized receipt threshold",
+    "expected_quote_substring": "Itemized receipts must be attached for every single expense exceeding $25 USD.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0109",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Corporate Travel and Expense Policy: how does receipt requirement apply to employees?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Receipt Requirement"
+    ],
+    "reference_fact": "$25 USD itemized receipt threshold",
+    "expected_quote_substring": "Itemized receipts must be attached for every single expense exceeding $25 USD.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0110",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Receipt Requirement under Corporate Travel and Expense Policy.",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Receipt Requirement"
+    ],
+    "reference_fact": "$25 USD itemized receipt threshold",
+    "expected_quote_substring": "Itemized receipts must be attached for every single expense exceeding $25 USD.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0111",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Corporate Travel and Expense Policy specify regarding Submission Window?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "30 calendar days expense submission window",
+    "expected_quote_substring": "Expense reports must be submitted within 30 calendar days of trip completion.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0112",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for submission window?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "30 calendar days expense submission window",
+    "expected_quote_substring": "Expense reports must be submitted within 30 calendar days of trip completion.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0113",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for submission window (Global).",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "30 calendar days expense submission window",
+    "expected_quote_substring": "Expense reports must be submitted within 30 calendar days of trip completion.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0114",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Corporate Travel and Expense Policy: how does submission window apply to employees?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "30 calendar days expense submission window",
+    "expected_quote_substring": "Expense reports must be submitted within 30 calendar days of trip completion.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0115",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Submission Window under Corporate Travel and Expense Policy.",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "30 calendar days expense submission window",
+    "expected_quote_substring": "Expense reports must be submitted within 30 calendar days of trip completion.",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0116",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Vendor Procurement and Signing Authority Policy specify regarding Competitive Bidding Threshold?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Competitive Bidding Threshold"
+    ],
+    "reference_fact": "$50,000 threshold requiring 3 competitive bids",
+    "expected_quote_substring": "Any new software or consulting purchase exceeding $50,000 USD annually must obta",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0117",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for competitive bidding threshold?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Competitive Bidding Threshold"
+    ],
+    "reference_fact": "$50,000 threshold requiring 3 competitive bids",
+    "expected_quote_substring": "Any new software or consulting purchase exceeding $50,000 USD annually must obta",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0118",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for competitive bidding threshold (Global).",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Competitive Bidding Threshold"
+    ],
+    "reference_fact": "$50,000 threshold requiring 3 competitive bids",
+    "expected_quote_substring": "Any new software or consulting purchase exceeding $50,000 USD annually must obta",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0119",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Vendor Procurement and Signing Authority Policy: how does competitive bidding threshold apply to employees?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Competitive Bidding Threshold"
+    ],
+    "reference_fact": "$50,000 threshold requiring 3 competitive bids",
+    "expected_quote_substring": "Any new software or consulting purchase exceeding $50,000 USD annually must obta",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0120",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Competitive Bidding Threshold under Vendor Procurement and Signing Authority Policy.",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Competitive Bidding Threshold"
+    ],
+    "reference_fact": "$50,000 threshold requiring 3 competitive bids",
+    "expected_quote_substring": "Any new software or consulting purchase exceeding $50,000 USD annually must obta",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0121",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Vendor Procurement and Signing Authority Policy specify regarding Director Signing Limit?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Director Signing Limit"
+    ],
+    "reference_fact": "$25,000 Director signing limit",
+    "expected_quote_substring": "Department Directors may approve purchase orders up to $25,000 USD without Vice ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0122",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for director signing limit?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Director Signing Limit"
+    ],
+    "reference_fact": "$25,000 Director signing limit",
+    "expected_quote_substring": "Department Directors may approve purchase orders up to $25,000 USD without Vice ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0123",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for director signing limit (Global).",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Director Signing Limit"
+    ],
+    "reference_fact": "$25,000 Director signing limit",
+    "expected_quote_substring": "Department Directors may approve purchase orders up to $25,000 USD without Vice ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0124",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Vendor Procurement and Signing Authority Policy: how does director signing limit apply to employees?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Director Signing Limit"
+    ],
+    "reference_fact": "$25,000 Director signing limit",
+    "expected_quote_substring": "Department Directors may approve purchase orders up to $25,000 USD without Vice ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0125",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Director Signing Limit under Vendor Procurement and Signing Authority Policy.",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Director Signing Limit"
+    ],
+    "reference_fact": "$25,000 Director signing limit",
+    "expected_quote_substring": "Department Directors may approve purchase orders up to $25,000 USD without Vice ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0126",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Vendor Procurement and Signing Authority Policy specify regarding CFO Approval Requirement?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "CFO Approval Requirement"
+    ],
+    "reference_fact": "$250,000 CFO approval requirement",
+    "expected_quote_substring": "Multi-year contracts exceeding $250,000 total contract value must receive writte",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0127",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for cfo approval requirement?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "CFO Approval Requirement"
+    ],
+    "reference_fact": "$250,000 CFO approval requirement",
+    "expected_quote_substring": "Multi-year contracts exceeding $250,000 total contract value must receive writte",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0128",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for cfo approval requirement (Global).",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "CFO Approval Requirement"
+    ],
+    "reference_fact": "$250,000 CFO approval requirement",
+    "expected_quote_substring": "Multi-year contracts exceeding $250,000 total contract value must receive writte",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0129",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Vendor Procurement and Signing Authority Policy: how does cfo approval requirement apply to employees?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "CFO Approval Requirement"
+    ],
+    "reference_fact": "$250,000 CFO approval requirement",
+    "expected_quote_substring": "Multi-year contracts exceeding $250,000 total contract value must receive writte",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0130",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in CFO Approval Requirement under Vendor Procurement and Signing Authority Policy.",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "CFO Approval Requirement"
+    ],
+    "reference_fact": "$250,000 CFO approval requirement",
+    "expected_quote_substring": "Multi-year contracts exceeding $250,000 total contract value must receive writte",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0131",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "What does the Vendor Procurement and Signing Authority Policy specify regarding Payment Terms Standard?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Payment Terms Standard"
+    ],
+    "reference_fact": "Net-45 standard payment terms",
+    "expected_quote_substring": "Standard supplier invoices are paid on Net-45 payment terms unless early-payment",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0132",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for payment terms standard?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Payment Terms Standard"
+    ],
+    "reference_fact": "Net-45 standard payment terms",
+    "expected_quote_substring": "Standard supplier invoices are paid on Net-45 payment terms unless early-payment",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0133",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for payment terms standard (Global).",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Payment Terms Standard"
+    ],
+    "reference_fact": "Net-45 standard payment terms",
+    "expected_quote_substring": "Standard supplier invoices are paid on Net-45 payment terms unless early-payment",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0134",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Vendor Procurement and Signing Authority Policy: how does payment terms standard apply to employees?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Payment Terms Standard"
+    ],
+    "reference_fact": "Net-45 standard payment terms",
+    "expected_quote_substring": "Standard supplier invoices are paid on Net-45 payment terms unless early-payment",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0135",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Payment Terms Standard under Vendor Procurement and Signing Authority Policy.",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [
+      "Payment Terms Standard"
+    ],
+    "reference_fact": "Net-45 standard payment terms",
+    "expected_quote_substring": "Standard supplier invoices are paid on Net-45 payment terms unless early-payment",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0136",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Paid Leave and Parental Benefits Policy specify regarding Annual Vacation Carryover?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "10 unused vacation days carryover",
+    "expected_quote_substring": "US employees may carry over a maximum of 10 unused vacation days into the follow",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0137",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for annual vacation carryover?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "10 unused vacation days carryover",
+    "expected_quote_substring": "US employees may carry over a maximum of 10 unused vacation days into the follow",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0138",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for annual vacation carryover (US).",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "10 unused vacation days carryover",
+    "expected_quote_substring": "US employees may carry over a maximum of 10 unused vacation days into the follow",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0139",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Paid Leave and Parental Benefits Policy: how does annual vacation carryover apply to employees?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "10 unused vacation days carryover",
+    "expected_quote_substring": "US employees may carry over a maximum of 10 unused vacation days into the follow",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0140",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Annual Vacation Carryover under Paid Leave and Parental Benefits Policy.",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "10 unused vacation days carryover",
+    "expected_quote_substring": "US employees may carry over a maximum of 10 unused vacation days into the follow",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0141",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Paid Leave and Parental Benefits Policy specify regarding Parental Leave Duration?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Parental Leave Duration"
+    ],
+    "reference_fact": "16 weeks paid parental leave after 6 months",
+    "expected_quote_substring": "Full-time employees with at least 6 months of tenure receive 16 weeks of fully p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0142",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for parental leave duration?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Parental Leave Duration"
+    ],
+    "reference_fact": "16 weeks paid parental leave after 6 months",
+    "expected_quote_substring": "Full-time employees with at least 6 months of tenure receive 16 weeks of fully p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0143",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for parental leave duration (US).",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Parental Leave Duration"
+    ],
+    "reference_fact": "16 weeks paid parental leave after 6 months",
+    "expected_quote_substring": "Full-time employees with at least 6 months of tenure receive 16 weeks of fully p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0144",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Paid Leave and Parental Benefits Policy: how does parental leave duration apply to employees?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Parental Leave Duration"
+    ],
+    "reference_fact": "16 weeks paid parental leave after 6 months",
+    "expected_quote_substring": "Full-time employees with at least 6 months of tenure receive 16 weeks of fully p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0145",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Parental Leave Duration under Paid Leave and Parental Benefits Policy.",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Parental Leave Duration"
+    ],
+    "reference_fact": "16 weeks paid parental leave after 6 months",
+    "expected_quote_substring": "Full-time employees with at least 6 months of tenure receive 16 weeks of fully p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0146",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Paid Leave and Parental Benefits Policy specify regarding Bereavement Leave?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Bereavement Leave"
+    ],
+    "reference_fact": "5 paid business days bereavement leave",
+    "expected_quote_substring": "Employees receive up to 5 paid business days of bereavement leave for immediate ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0147",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for bereavement leave?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Bereavement Leave"
+    ],
+    "reference_fact": "5 paid business days bereavement leave",
+    "expected_quote_substring": "Employees receive up to 5 paid business days of bereavement leave for immediate ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0148",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for bereavement leave (US).",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Bereavement Leave"
+    ],
+    "reference_fact": "5 paid business days bereavement leave",
+    "expected_quote_substring": "Employees receive up to 5 paid business days of bereavement leave for immediate ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0149",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Paid Leave and Parental Benefits Policy: how does bereavement leave apply to employees?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Bereavement Leave"
+    ],
+    "reference_fact": "5 paid business days bereavement leave",
+    "expected_quote_substring": "Employees receive up to 5 paid business days of bereavement leave for immediate ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0150",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Bereavement Leave under Paid Leave and Parental Benefits Policy.",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Bereavement Leave"
+    ],
+    "reference_fact": "5 paid business days bereavement leave",
+    "expected_quote_substring": "Employees receive up to 5 paid business days of bereavement leave for immediate ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0151",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Paid Leave and Parental Benefits Policy specify regarding Sabbatical Eligibility?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Sabbatical Eligibility"
+    ],
+    "reference_fact": "4-week paid sabbatical after 5 years",
+    "expected_quote_substring": "Employees who complete 5 continuous years of service are eligible for a 4-week p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0152",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for sabbatical eligibility?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Sabbatical Eligibility"
+    ],
+    "reference_fact": "4-week paid sabbatical after 5 years",
+    "expected_quote_substring": "Employees who complete 5 continuous years of service are eligible for a 4-week p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0153",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for sabbatical eligibility (US).",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Sabbatical Eligibility"
+    ],
+    "reference_fact": "4-week paid sabbatical after 5 years",
+    "expected_quote_substring": "Employees who complete 5 continuous years of service are eligible for a 4-week p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0154",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Paid Leave and Parental Benefits Policy: how does sabbatical eligibility apply to employees?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Sabbatical Eligibility"
+    ],
+    "reference_fact": "4-week paid sabbatical after 5 years",
+    "expected_quote_substring": "Employees who complete 5 continuous years of service are eligible for a 4-week p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0155",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Sabbatical Eligibility under Paid Leave and Parental Benefits Policy.",
+    "gold_doc_slugs": [
+      "leave_benefits_2025"
+    ],
+    "gold_headings": [
+      "Sabbatical Eligibility"
+    ],
+    "reference_fact": "4-week paid sabbatical after 5 years",
+    "expected_quote_substring": "Employees who complete 5 continuous years of service are eligible for a 4-week p",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0156",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the European Union Paid Leave Policy specify regarding Annual Vacation Carryover?",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "15 unused vacation days carryover in EU",
+    "expected_quote_substring": "EU employees may carry over up to 15 unused vacation days into the first quarter",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0157",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for annual vacation carryover?",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "15 unused vacation days carryover in EU",
+    "expected_quote_substring": "EU employees may carry over up to 15 unused vacation days into the first quarter",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0158",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for annual vacation carryover (EU).",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "15 unused vacation days carryover in EU",
+    "expected_quote_substring": "EU employees may carry over up to 15 unused vacation days into the first quarter",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0159",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on European Union Paid Leave Policy: how does annual vacation carryover apply to employees?",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "15 unused vacation days carryover in EU",
+    "expected_quote_substring": "EU employees may carry over up to 15 unused vacation days into the first quarter",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0160",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Annual Vacation Carryover under European Union Paid Leave Policy.",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Annual Vacation Carryover"
+    ],
+    "reference_fact": "15 unused vacation days carryover in EU",
+    "expected_quote_substring": "EU employees may carry over up to 15 unused vacation days into the first quarter",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0161",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the European Union Paid Leave Policy specify regarding Minimum Annual Leave?",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Minimum Annual Leave"
+    ],
+    "reference_fact": "28 paid vacation days in EU",
+    "expected_quote_substring": "Full-time employees in European Union entities accrue 28 paid statutory vacation",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0162",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under People Ops policy, what is the rule for minimum annual leave?",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Minimum Annual Leave"
+    ],
+    "reference_fact": "28 paid vacation days in EU",
+    "expected_quote_substring": "Full-time employees in European Union entities accrue 28 paid statutory vacation",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0163",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for minimum annual leave (EU).",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Minimum Annual Leave"
+    ],
+    "reference_fact": "28 paid vacation days in EU",
+    "expected_quote_substring": "Full-time employees in European Union entities accrue 28 paid statutory vacation",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0164",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on European Union Paid Leave Policy: how does minimum annual leave apply to employees?",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Minimum Annual Leave"
+    ],
+    "reference_fact": "28 paid vacation days in EU",
+    "expected_quote_substring": "Full-time employees in European Union entities accrue 28 paid statutory vacation",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0165",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Minimum Annual Leave under European Union Paid Leave Policy.",
+    "gold_doc_slugs": [
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [
+      "Minimum Annual Leave"
+    ],
+    "reference_fact": "28 paid vacation days in EU",
+    "expected_quote_substring": "Full-time employees in European Union entities accrue 28 paid statutory vacation",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0166",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Legacy Travel Expense Policy 2022 (Expired) specify regarding Daily Meal Cap?",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$65 per day expired 2022 meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $65 per day. This 20",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0167",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for daily meal cap?",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$65 per day expired 2022 meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $65 per day. This 20",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0168",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for daily meal cap (Global).",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$65 per day expired 2022 meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $65 per day. This 20",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0169",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Legacy Travel Expense Policy 2022 (Expired): how does daily meal cap apply to employees?",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$65 per day expired 2022 meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $65 per day. This 20",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0170",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Daily Meal Cap under Legacy Travel Expense Policy 2022 (Expired).",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Daily Meal Cap"
+    ],
+    "reference_fact": "$65 per day expired 2022 meal cap",
+    "expected_quote_substring": "Domestic business travel meal reimbursement must not exceed $65 per day. This 20",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0171",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "What does the Legacy Travel Expense Policy 2022 (Expired) specify regarding Submission Window?",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "14 calendar days expired 2022 window",
+    "expected_quote_substring": "Expense reports must be submitted within 14 calendar days under the 2022 schedul",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0172",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Finance policy, what is the rule for submission window?",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "14 calendar days expired 2022 window",
+    "expected_quote_substring": "Expense reports must be submitted within 14 calendar days under the 2022 schedul",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0173",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for submission window (Global).",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "14 calendar days expired 2022 window",
+    "expected_quote_substring": "Expense reports must be submitted within 14 calendar days under the 2022 schedul",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0174",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Legacy Travel Expense Policy 2022 (Expired): how does submission window apply to employees?",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "14 calendar days expired 2022 window",
+    "expected_quote_substring": "Expense reports must be submitted within 14 calendar days under the 2022 schedul",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0175",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Submission Window under Legacy Travel Expense Policy 2022 (Expired).",
+    "gold_doc_slugs": [
+      "legacy_expense_2022"
+    ],
+    "gold_headings": [
+      "Submission Window"
+    ],
+    "reference_fact": "14 calendar days expired 2022 window",
+    "expected_quote_substring": "Expense reports must be submitted within 14 calendar days under the 2022 schedul",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0176",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Global Code of Business Conduct and Ethics specify regarding Gift Acceptance Cap?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Gift Acceptance Cap"
+    ],
+    "reference_fact": "$100 USD vendor gift cap",
+    "expected_quote_substring": "Employees must not accept gifts, meals, or hospitality from vendors valued above",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0177",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for gift acceptance cap?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Gift Acceptance Cap"
+    ],
+    "reference_fact": "$100 USD vendor gift cap",
+    "expected_quote_substring": "Employees must not accept gifts, meals, or hospitality from vendors valued above",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0178",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for gift acceptance cap (Global).",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Gift Acceptance Cap"
+    ],
+    "reference_fact": "$100 USD vendor gift cap",
+    "expected_quote_substring": "Employees must not accept gifts, meals, or hospitality from vendors valued above",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0179",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Global Code of Business Conduct and Ethics: how does gift acceptance cap apply to employees?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Gift Acceptance Cap"
+    ],
+    "reference_fact": "$100 USD vendor gift cap",
+    "expected_quote_substring": "Employees must not accept gifts, meals, or hospitality from vendors valued above",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0180",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Gift Acceptance Cap under Global Code of Business Conduct and Ethics.",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Gift Acceptance Cap"
+    ],
+    "reference_fact": "$100 USD vendor gift cap",
+    "expected_quote_substring": "Employees must not accept gifts, meals, or hospitality from vendors valued above",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0181",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Global Code of Business Conduct and Ethics specify regarding Outside Employment Disclosure?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Outside Employment Disclosure"
+    ],
+    "reference_fact": "15 days prior written disclosure to Compliance",
+    "expected_quote_substring": "Any paid outside consulting or board membership must be disclosed in writing to ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0182",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for outside employment disclosure?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Outside Employment Disclosure"
+    ],
+    "reference_fact": "15 days prior written disclosure to Compliance",
+    "expected_quote_substring": "Any paid outside consulting or board membership must be disclosed in writing to ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0183",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for outside employment disclosure (Global).",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Outside Employment Disclosure"
+    ],
+    "reference_fact": "15 days prior written disclosure to Compliance",
+    "expected_quote_substring": "Any paid outside consulting or board membership must be disclosed in writing to ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0184",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Global Code of Business Conduct and Ethics: how does outside employment disclosure apply to employees?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Outside Employment Disclosure"
+    ],
+    "reference_fact": "15 days prior written disclosure to Compliance",
+    "expected_quote_substring": "Any paid outside consulting or board membership must be disclosed in writing to ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0185",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Outside Employment Disclosure under Global Code of Business Conduct and Ethics.",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Outside Employment Disclosure"
+    ],
+    "reference_fact": "15 days prior written disclosure to Compliance",
+    "expected_quote_substring": "Any paid outside consulting or board membership must be disclosed in writing to ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0186",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "What does the Global Code of Business Conduct and Ethics specify regarding Whistleblower Non-Retaliation?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Whistleblower Non-Retaliation"
+    ],
+    "reference_fact": "Strict non-retaliation for Ethics Hotline reports",
+    "expected_quote_substring": "Good-faith reports submitted to the Ethics Hotline are strictly protected agains",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0187",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Legal policy, what is the rule for whistleblower non-retaliation?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Whistleblower Non-Retaliation"
+    ],
+    "reference_fact": "Strict non-retaliation for Ethics Hotline reports",
+    "expected_quote_substring": "Good-faith reports submitted to the Ethics Hotline are strictly protected agains",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0188",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for whistleblower non-retaliation (Global).",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Whistleblower Non-Retaliation"
+    ],
+    "reference_fact": "Strict non-retaliation for Ethics Hotline reports",
+    "expected_quote_substring": "Good-faith reports submitted to the Ethics Hotline are strictly protected agains",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0189",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Global Code of Business Conduct and Ethics: how does whistleblower non-retaliation apply to employees?",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Whistleblower Non-Retaliation"
+    ],
+    "reference_fact": "Strict non-retaliation for Ethics Hotline reports",
+    "expected_quote_substring": "Good-faith reports submitted to the Ethics Hotline are strictly protected agains",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0190",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Whistleblower Non-Retaliation under Global Code of Business Conduct and Ethics.",
+    "gold_doc_slugs": [
+      "code_of_conduct"
+    ],
+    "gold_headings": [
+      "Whistleblower Non-Retaliation"
+    ],
+    "reference_fact": "Strict non-retaliation for Ethics Hotline reports",
+    "expected_quote_substring": "Good-faith reports submitted to the Ethics Hotline are strictly protected agains",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0191",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "What does the Enterprise AI and Model Governance Policy specify regarding Confidential Data Prohibition?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Confidential Data Prohibition"
+    ],
+    "reference_fact": "Prohibited from unapproved external hosted AI",
+    "expected_quote_substring": "Employees must not paste Restricted or Confidential customer records into unappr",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0192",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for confidential data prohibition?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Confidential Data Prohibition"
+    ],
+    "reference_fact": "Prohibited from unapproved external hosted AI",
+    "expected_quote_substring": "Employees must not paste Restricted or Confidential customer records into unappr",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0193",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for confidential data prohibition (Global).",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Confidential Data Prohibition"
+    ],
+    "reference_fact": "Prohibited from unapproved external hosted AI",
+    "expected_quote_substring": "Employees must not paste Restricted or Confidential customer records into unappr",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0194",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise AI and Model Governance Policy: how does confidential data prohibition apply to employees?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Confidential Data Prohibition"
+    ],
+    "reference_fact": "Prohibited from unapproved external hosted AI",
+    "expected_quote_substring": "Employees must not paste Restricted or Confidential customer records into unappr",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0195",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Confidential Data Prohibition under Enterprise AI and Model Governance Policy.",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Confidential Data Prohibition"
+    ],
+    "reference_fact": "Prohibited from unapproved external hosted AI",
+    "expected_quote_substring": "Employees must not paste Restricted or Confidential customer records into unappr",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0196",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "What does the Enterprise AI and Model Governance Policy specify regarding Local Inference Mandate?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Local Inference Mandate"
+    ],
+    "reference_fact": "Local inference with zero outbound telemetry",
+    "expected_quote_substring": "Internal RAG platforms handling regulated contracts must execute all inference l",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0197",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for local inference mandate?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Local Inference Mandate"
+    ],
+    "reference_fact": "Local inference with zero outbound telemetry",
+    "expected_quote_substring": "Internal RAG platforms handling regulated contracts must execute all inference l",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0198",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for local inference mandate (Global).",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Local Inference Mandate"
+    ],
+    "reference_fact": "Local inference with zero outbound telemetry",
+    "expected_quote_substring": "Internal RAG platforms handling regulated contracts must execute all inference l",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0199",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise AI and Model Governance Policy: how does local inference mandate apply to employees?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Local Inference Mandate"
+    ],
+    "reference_fact": "Local inference with zero outbound telemetry",
+    "expected_quote_substring": "Internal RAG platforms handling regulated contracts must execute all inference l",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0200",
+    "split": "test",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Local Inference Mandate under Enterprise AI and Model Governance Policy.",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Local Inference Mandate"
+    ],
+    "reference_fact": "Local inference with zero outbound telemetry",
+    "expected_quote_substring": "Internal RAG platforms handling regulated contracts must execute all inference l",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0201",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Enterprise AI and Model Governance Policy specify regarding Model Review Cadence?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Model Review Cadence"
+    ],
+    "reference_fact": "180 days model digest re-audit",
+    "expected_quote_substring": "Approved local model weights and digests must be re-audited every 180 days by AI",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0202",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for model review cadence?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Model Review Cadence"
+    ],
+    "reference_fact": "180 days model digest re-audit",
+    "expected_quote_substring": "Approved local model weights and digests must be re-audited every 180 days by AI",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0203",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for model review cadence (Global).",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Model Review Cadence"
+    ],
+    "reference_fact": "180 days model digest re-audit",
+    "expected_quote_substring": "Approved local model weights and digests must be re-audited every 180 days by AI",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0204",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Enterprise AI and Model Governance Policy: how does model review cadence apply to employees?",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Model Review Cadence"
+    ],
+    "reference_fact": "180 days model digest re-audit",
+    "expected_quote_substring": "Approved local model weights and digests must be re-audited every 180 days by AI",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0205",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Model Review Cadence under Enterprise AI and Model Governance Policy.",
+    "gold_doc_slugs": [
+      "ai_acceptable_use"
+    ],
+    "gold_headings": [
+      "Model Review Cadence"
+    ],
+    "reference_fact": "180 days model digest re-audit",
+    "expected_quote_substring": "Approved local model weights and digests must be re-audited every 180 days by AI",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0206",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "What does the Identity and Access Management Standard specify regarding Password Length Minimum?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Password Length Minimum"
+    ],
+    "reference_fact": "12 characters minimum hashed with Argon2id",
+    "expected_quote_substring": "All local service and user accounts must use passwords of at least 12 characters",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0207",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for password length minimum?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Password Length Minimum"
+    ],
+    "reference_fact": "12 characters minimum hashed with Argon2id",
+    "expected_quote_substring": "All local service and user accounts must use passwords of at least 12 characters",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0208",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for password length minimum (Global).",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Password Length Minimum"
+    ],
+    "reference_fact": "12 characters minimum hashed with Argon2id",
+    "expected_quote_substring": "All local service and user accounts must use passwords of at least 12 characters",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0209",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Identity and Access Management Standard: how does password length minimum apply to employees?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Password Length Minimum"
+    ],
+    "reference_fact": "12 characters minimum hashed with Argon2id",
+    "expected_quote_substring": "All local service and user accounts must use passwords of at least 12 characters",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0210",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Password Length Minimum under Identity and Access Management Standard.",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Password Length Minimum"
+    ],
+    "reference_fact": "12 characters minimum hashed with Argon2id",
+    "expected_quote_substring": "All local service and user accounts must use passwords of at least 12 characters",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0211",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Identity and Access Management Standard specify regarding Session Idle Timeout?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Session Idle Timeout"
+    ],
+    "reference_fact": "24 hours session timeout",
+    "expected_quote_substring": "Interactive administrative sessions must automatically expire after 24 hours of ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0212",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for session idle timeout?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Session Idle Timeout"
+    ],
+    "reference_fact": "24 hours session timeout",
+    "expected_quote_substring": "Interactive administrative sessions must automatically expire after 24 hours of ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0213",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for session idle timeout (Global).",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Session Idle Timeout"
+    ],
+    "reference_fact": "24 hours session timeout",
+    "expected_quote_substring": "Interactive administrative sessions must automatically expire after 24 hours of ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0214",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Identity and Access Management Standard: how does session idle timeout apply to employees?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Session Idle Timeout"
+    ],
+    "reference_fact": "24 hours session timeout",
+    "expected_quote_substring": "Interactive administrative sessions must automatically expire after 24 hours of ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0215",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Session Idle Timeout under Identity and Access Management Standard.",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Session Idle Timeout"
+    ],
+    "reference_fact": "24 hours session timeout",
+    "expected_quote_substring": "Interactive administrative sessions must automatically expire after 24 hours of ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0216",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Identity and Access Management Standard specify regarding Quarterly Access Review?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Quarterly Access Review"
+    ],
+    "reference_fact": "90 days membership recertification",
+    "expected_quote_substring": "Workspace administrators must complete membership and role recertification every",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0217",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for quarterly access review?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Quarterly Access Review"
+    ],
+    "reference_fact": "90 days membership recertification",
+    "expected_quote_substring": "Workspace administrators must complete membership and role recertification every",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0218",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for quarterly access review (Global).",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Quarterly Access Review"
+    ],
+    "reference_fact": "90 days membership recertification",
+    "expected_quote_substring": "Workspace administrators must complete membership and role recertification every",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0219",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Identity and Access Management Standard: how does quarterly access review apply to employees?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Quarterly Access Review"
+    ],
+    "reference_fact": "90 days membership recertification",
+    "expected_quote_substring": "Workspace administrators must complete membership and role recertification every",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0220",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Quarterly Access Review under Identity and Access Management Standard.",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Quarterly Access Review"
+    ],
+    "reference_fact": "90 days membership recertification",
+    "expected_quote_substring": "Workspace administrators must complete membership and role recertification every",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0221",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "What does the Identity and Access Management Standard specify regarding Offboarding Revocation?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Offboarding Revocation"
+    ],
+    "reference_fact": "1 hour involuntary offboarding revocation",
+    "expected_quote_substring": "Upon involuntary termination, all SSO, VPN, and workspace credentials must be re",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0222",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Security policy, what is the rule for offboarding revocation?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Offboarding Revocation"
+    ],
+    "reference_fact": "1 hour involuntary offboarding revocation",
+    "expected_quote_substring": "Upon involuntary termination, all SSO, VPN, and workspace credentials must be re",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0223",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for offboarding revocation (Global).",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Offboarding Revocation"
+    ],
+    "reference_fact": "1 hour involuntary offboarding revocation",
+    "expected_quote_substring": "Upon involuntary termination, all SSO, VPN, and workspace credentials must be re",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0224",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Identity and Access Management Standard: how does offboarding revocation apply to employees?",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Offboarding Revocation"
+    ],
+    "reference_fact": "1 hour involuntary offboarding revocation",
+    "expected_quote_substring": "Upon involuntary termination, all SSO, VPN, and workspace credentials must be re",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0225",
+    "split": "tuning",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Offboarding Revocation under Identity and Access Management Standard.",
+    "gold_doc_slugs": [
+      "access_control_standard"
+    ],
+    "gold_headings": [
+      "Offboarding Revocation"
+    ],
+    "reference_fact": "1 hour involuntary offboarding revocation",
+    "expected_quote_substring": "Upon involuntary termination, all SSO, VPN, and workspace credentials must be re",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0226",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "What does the Business Continuity and Backup Recovery Standard specify regarding Recovery Point Objective?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Point Objective"
+    ],
+    "reference_fact": "15 minutes RPO",
+    "expected_quote_substring": "Tier-1 databases must maintain a Recovery Point Objective (RPO) of no more than ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0227",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Infrastructure policy, what is the rule for recovery point objective?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Point Objective"
+    ],
+    "reference_fact": "15 minutes RPO",
+    "expected_quote_substring": "Tier-1 databases must maintain a Recovery Point Objective (RPO) of no more than ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0228",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for recovery point objective (Global).",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Point Objective"
+    ],
+    "reference_fact": "15 minutes RPO",
+    "expected_quote_substring": "Tier-1 databases must maintain a Recovery Point Objective (RPO) of no more than ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0229",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Business Continuity and Backup Recovery Standard: how does recovery point objective apply to employees?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Point Objective"
+    ],
+    "reference_fact": "15 minutes RPO",
+    "expected_quote_substring": "Tier-1 databases must maintain a Recovery Point Objective (RPO) of no more than ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0230",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Recovery Point Objective under Business Continuity and Backup Recovery Standard.",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Point Objective"
+    ],
+    "reference_fact": "15 minutes RPO",
+    "expected_quote_substring": "Tier-1 databases must maintain a Recovery Point Objective (RPO) of no more than ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0231",
+    "split": "tuning",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "What does the Business Continuity and Backup Recovery Standard specify regarding Recovery Time Objective?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Time Objective"
+    ],
+    "reference_fact": "4 hours RTO",
+    "expected_quote_substring": "Tier-1 production systems must achieve a Recovery Time Objective (RTO) within 4 ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0232",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Infrastructure policy, what is the rule for recovery time objective?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Time Objective"
+    ],
+    "reference_fact": "4 hours RTO",
+    "expected_quote_substring": "Tier-1 production systems must achieve a Recovery Time Objective (RTO) within 4 ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0233",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for recovery time objective (Global).",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Time Objective"
+    ],
+    "reference_fact": "4 hours RTO",
+    "expected_quote_substring": "Tier-1 production systems must achieve a Recovery Time Objective (RTO) within 4 ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0234",
+    "split": "tuning",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Business Continuity and Backup Recovery Standard: how does recovery time objective apply to employees?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Time Objective"
+    ],
+    "reference_fact": "4 hours RTO",
+    "expected_quote_substring": "Tier-1 production systems must achieve a Recovery Time Objective (RTO) within 4 ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0235",
+    "split": "test",
+    "category": "numeric",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Recovery Time Objective under Business Continuity and Backup Recovery Standard.",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Recovery Time Objective"
+    ],
+    "reference_fact": "4 hours RTO",
+    "expected_quote_substring": "Tier-1 production systems must achieve a Recovery Time Objective (RTO) within 4 ",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0236",
+    "split": "test",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "What does the Business Continuity and Backup Recovery Standard specify regarding Restore Drill Frequency?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Restore Drill Frequency"
+    ],
+    "reference_fact": "Quarterly clean restore drills",
+    "expected_quote_substring": "Full database and object-storage restore drills must be executed in a clean envi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0237",
+    "split": "tuning",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Under Infrastructure policy, what is the rule for restore drill frequency?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Restore Drill Frequency"
+    ],
+    "reference_fact": "Quarterly clean restore drills",
+    "expected_quote_substring": "Full database and object-storage restore drills must be executed in a clean envi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0238",
+    "split": "test",
+    "category": "exact_term",
+    "answerable": true,
+    "question": "State the exact requirement or limit for restore drill frequency (Global).",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Restore Drill Frequency"
+    ],
+    "reference_fact": "Quarterly clean restore drills",
+    "expected_quote_substring": "Full database and object-storage restore drills must be executed in a clean envi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0239",
+    "split": "test",
+    "category": "follow_up",
+    "answerable": true,
+    "question": "Following up on Business Continuity and Backup Recovery Standard: how does restore drill frequency apply to employees?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Restore Drill Frequency"
+    ],
+    "reference_fact": "Quarterly clean restore drills",
+    "expected_quote_substring": "Full database and object-storage restore drills must be executed in a clean envi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0240",
+    "split": "tuning",
+    "category": "single_hop",
+    "answerable": true,
+    "question": "Compare or summarize the threshold/deadline in Restore Drill Frequency under Business Continuity and Backup Recovery Standard.",
+    "gold_doc_slugs": [
+      "cloud_backup_policy"
+    ],
+    "gold_headings": [
+      "Restore Drill Frequency"
+    ],
+    "reference_fact": "Quarterly clean restore drills",
+    "expected_quote_substring": "Full database and object-storage restore drills must be executed in a clean envi",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0241",
+    "split": "test",
+    "category": "multi_hop",
+    "answerable": true,
+    "question": "If an employee reports a security incident internally and it affects EU personal data, what are both the internal SOC deadline and the EU regulatory notification deadline?",
+    "gold_doc_slugs": [
+      "incident_response_policy",
+      "security_contractor_standard"
+    ],
+    "gold_headings": [],
+    "reference_fact": "24 hours (or 4 hours per contractor standard) internal SOC, 72 hours EU breach notification",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0242",
+    "split": "test",
+    "category": "multi_hop",
+    "answerable": true,
+    "question": "What are the domestic travel daily meal cap, itemized receipt threshold, and expense submission deadline under the current 2025 travel policy?",
+    "gold_doc_slugs": [
+      "travel_expense_policy"
+    ],
+    "gold_headings": [],
+    "reference_fact": "$95/day meals, $25 receipts, 30 calendar days submission",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0243",
+    "split": "tuning",
+    "category": "multi_hop",
+    "answerable": true,
+    "question": "How does the US vacation carryover limit differ from the EU vacation carryover limit?",
+    "gold_doc_slugs": [
+      "leave_benefits_2025",
+      "leave_benefits_eu_2025"
+    ],
+    "gold_headings": [],
+    "reference_fact": "US allows 10 days carryover; EU allows 15 days carryover",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0244",
+    "split": "test",
+    "category": "multi_hop",
+    "answerable": true,
+    "question": "What approval is required for a $300,000 multi-year software purchase and how many competitive bids are required?",
+    "gold_doc_slugs": [
+      "procurement_policy"
+    ],
+    "gold_headings": [],
+    "reference_fact": "3 written competitive bids (>$50,000) and written CFO approval (>$250,000)",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0245",
+    "split": "test",
+    "category": "multi_hop",
+    "answerable": true,
+    "question": "What are the required RPO, RTO, and immutable audit log retention periods for enterprise systems?",
+    "gold_doc_slugs": [
+      "cloud_backup_policy",
+      "data_retention_2025"
+    ],
+    "gold_headings": [],
+    "reference_fact": "15 min RPO, 4 hours RTO, 365 days immutable audit logs",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0246",
+    "split": "tuning",
+    "category": "multi_hop",
+    "answerable": true,
+    "question": "How do the 2025 Remote Work Policy and the 2026 Global Employee Handbook Addendum differ on the annual home office equipment stipend?",
+    "gold_doc_slugs": [
+      "remote_work_2025",
+      "handbook_addendum_2026"
+    ],
+    "gold_headings": [],
+    "reference_fact": "Conflict: $750 USD vs $1200 USD annual stipend",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0247",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the corporate reimbursement limit for personal helicopter charters?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0248",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which employee won the 2024 annual company chess tournament?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0249",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the exact street address of the Tokyo warehouse loading dock?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0250",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How much equity did the CEO grant to the Series B lead investor?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0251",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the cafeteria menu for Thursday afternoons in the Zurich office?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0252",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What brand of espresso machine is installed on the fourth floor?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0253",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum pet insurance reimbursement for exotic reptiles?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0254",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the official Martian embassy fax number for planetary visas?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0255",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many parking spaces are reserved for motorcycles in Lisbon?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0256",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the company's private jet tail registration number?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0257",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the default Wi-Fi guest password for the Austin headquarters?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0258",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Who is the external auditor partner assigned to the Antarctica subsidiary?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0259",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the hourly overtime rate for underwater welding contractors?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0260",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum reimbursement for ski lift passes during winter retreats?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0261",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many liters of bottled water are ordered per month in Singapore?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0262",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the severance multiplier for employees hired in 1998?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0263",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which color paint code is mandated for executive conference rooms?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0264",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the policy for reimbursing cryptocurrency hardware wallets?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0265",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many days of paid leave are granted for adopting a racehorse?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0266",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the exact GPS latitude of the primary backup generator?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0267",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the bonus payout formula for the Chief Sustainability Officer in 2029?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0268",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which airline frequent-flyer program is mandatory for interns in Brazil?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0269",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the minimum credit score required to obtain a company bicycle?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0270",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many spare monitors are kept in the Reykjavik storage closet?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0271",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the quarterly budget allocated to office aquarium maintenance?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0272",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum height allowed for potted plants on desks?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0273",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Who approves reimbursement for private scuba diving certifications?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0274",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the company's preferred supplier for ceremonial swords?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0275",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the speed limit inside the underground corporate parking garage?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0276",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many paid volunteer days are provided exclusively for beekeeping?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0277",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the retention period for fax machine thermal paper rolls from 1995?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0278",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the daily stipend for bringing a parrot to the workplace?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0279",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the exact interest rate on the company's 2035 convertible bond?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0280",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which vendor supplies the company's branded umbrella handles?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0281",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the mandatory retirement age for board advisors in Canada?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0282",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many free dry-cleaning credits do interns receive each week?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0283",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the insurance deductible for company-owned sailboats?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0284",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which encryption algorithm is mandated for telegram transmissions?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0285",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the dress code for attending the annual shareholders' yacht race?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0286",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the tuition cap for culinary school night classes?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0287",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many electric vehicle chargers are installed at the Nairobi depot?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0288",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the reimbursement limit for custom mechanical keyboard switches?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0289",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum noise level in decibels permitted in the library lounge?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0290",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Who holds the physical key to the rooftop weather station?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0291",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the approved temperature setpoint in Fahrenheit for server racks?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0292",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many days notice are required to reserve the rooftop helipad?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0293",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the reimbursement allowance for personal genealogy DNA kits?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0294",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the mandatory waiting period before re-applying for a gym locker?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0295",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which external law firm handles maritime admiralty disputes in Panama?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0296",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the depreciation schedule for office ping-pong tables?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0297",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many free commuter ferry tickets are issued per quarter in Sydney?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0298",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the policy governing employee use of personal drones indoors?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0299",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the minimum GPA required for graduate internship applicants?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0300",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the monthly allowance for artisanal tea subscriptions?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0301",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many years must cafeteria grease-trap inspection logs be retained?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0302",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the corporate discount percentage at local bowling alleys?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0303",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Who is the designated fire warden for Building Z sub-basement 4?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0304",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum weight limit for personal packages delivered to reception?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0305",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the reimbursement rate per nautical mile for personal kayak commutes?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0306",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the official mascot name chosen during the 2021 brand refresh?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0307",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many paid hours are granted for renewing a commercial pilot license?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0308",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the warranty duration on company-issued noise-canceling headphones?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0309",
+    "split": "test",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the daily per-diem rate for overnight stays on lunar bases?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  },
+  {
+    "id": "q_0310",
+    "split": "tuning",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which courier service is exclusively contracted for transporting live orchids?",
+    "gold_doc_slugs": [],
+    "gold_headings": [],
+    "reference_fact": "ABSTAIN",
+    "review_status": "unreviewed"
+  }
+]

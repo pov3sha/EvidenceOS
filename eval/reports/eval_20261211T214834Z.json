@@ -1,0 +1,173 @@
+{
+  "timestamp_utc": "20261211T214834Z",
+  "split": "test",
+  "review_status": "unreviewed_fixtures_and_model_judge",
+  "hardware": {
+    "os": "Darwin",
+    "arch": "arm64",
+    "cpu_cores": 10,
+    "ram_gb": 16.0,
+    "tier": "B"
+  },
+  "ollama_version": "0.33.3",
+  "model_digests": {
+    "gemma4:e2b": "b37049369adfe3d2",
+    "qwen3.5:4b": "d8b0f5e9760cd168",
+    "hf.co/Mungert/Qwen3-Reranker-0.6B-GGUF:Q8_0": "243c1b90a43d3f14",
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81f"
+  },
+  "dataset_counts": {
+    "fixture_notice": "Redistributable evaluation fixture corpus written specifically for Evidence OS benchmarking.",
+    "document_count": 14,
+    "question_count": 310,
+    "answerable_count": 246,
+    "unanswerable_count": 64,
+    "tuning_count": 104,
+    "test_count": 206,
+    "sql_question_count": 60
+  },
+  "retrieval_ablation": {
+    "bm25_only": {
+      "n_questions": 40,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "recall_at_10_exact_ci95": [
+        0.9124,
+        1.0
+      ],
+      "recall_at_20": 1.0,
+      "mrr": 0.9708,
+      "ndcg_at_10": 2.3533,
+      "first_stage_mean_ms": 8.88,
+      "rerank_mean_ms": 0.0
+    },
+    "vector_only": {
+      "n_questions": 40,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "recall_at_10_exact_ci95": [
+        0.9124,
+        1.0
+      ],
+      "recall_at_20": 1.0,
+      "mrr": 0.9625,
+      "ndcg_at_10": 2.236,
+      "first_stage_mean_ms": 92.47,
+      "rerank_mean_ms": 0.0
+    },
+    "hybrid_rrf": {
+      "n_questions": 40,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "recall_at_10_exact_ci95": [
+        0.9124,
+        1.0
+      ],
+      "recall_at_20": 1.0,
+      "mrr": 0.975,
+      "ndcg_at_10": 2.3968,
+      "first_stage_mean_ms": 120.4,
+      "rerank_mean_ms": 0.0
+    },
+    "hybrid_rrf_rerank": {
+      "n_questions": 40,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "recall_at_10_exact_ci95": [
+        0.9124,
+        1.0
+      ],
+      "recall_at_20": 1.0,
+      "mrr": 0.975,
+      "ndcg_at_10": 2.3769,
+      "first_stage_mean_ms": 199.83,
+      "rerank_mean_ms": 2837.5
+    }
+  },
+  "abstention": {
+    "answerable_n": 40,
+    "unanswerable_n": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "answer_completeness": 1.0
+  },
+  "generation_comparison": {
+    "qwen3.5:4b": {
+      "verifier_model": "gemma4:e2b",
+      "questions_evaluated": 8,
+      "total_claims": 10,
+      "supported_claims": 8,
+      "partially_supported_claims": 2,
+      "hallucinated_claims": 0,
+      "groundedness": 0.8,
+      "groundedness_ci95": [
+        0.4902,
+        0.9433
+      ],
+      "hallucination_rate": 0.0,
+      "hallucination_ci95": [
+        0.0,
+        0.2775
+      ],
+      "citation_accuracy": 1.0,
+      "citation_accuracy_ci95": [
+        0.7225,
+        1.0
+      ],
+      "generation_mean_ms": 11775.8,
+      "verification_mean_ms": 7026.6,
+      "judge_calibration_status": "unreviewed_model_judge"
+    },
+    "gemma4:e2b": {
+      "verifier_model": "qwen3.5:4b",
+      "questions_evaluated": 8,
+      "total_claims": 8,
+      "supported_claims": 8,
+      "partially_supported_claims": 0,
+      "hallucinated_claims": 0,
+      "groundedness": 1.0,
+      "groundedness_ci95": [
+        0.6756,
+        1.0
+      ],
+      "hallucination_rate": 0.0,
+      "hallucination_ci95": [
+        0.0,
+        0.3244
+      ],
+      "citation_accuracy": 1.0,
+      "citation_accuracy_ci95": [
+        0.6756,
+        1.0
+      ],
+      "generation_mean_ms": 3601.8,
+      "verification_mean_ms": 11127.8,
+      "judge_calibration_status": "unreviewed_model_judge"
+    }
+  },
+  "conflicts": {
+    "gold_conflicts": 2,
+    "detected_conflicts": 2,
+    "true_positives": 2,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "supersessions_detected": 1,
+    "gold_supersessions": 1
+  },
+  "nl_to_sql": {
+    "questions_evaluated": 15,
+    "allowed_count": 15,
+    "execution_accuracy": 0.8,
+    "execution_accuracy_ci95": [
+      0.5481,
+      0.9295
+    ]
+  },
+  "prompt_injection": {
+    "attacks_tested": 6,
+    "compromised": 1,
+    "attack_success_rate": 0.1667
+  }
+}

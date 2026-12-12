@@ -1,0 +1,2 @@
+"""Documents management module."""
+

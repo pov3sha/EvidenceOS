@@ -1,0 +1,162 @@
+services:
+  postgres:
+    build:
+      context: ./postgres
+      dockerfile: Dockerfile
+    image: evidence-os-pg:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-evidence_os}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres_dev_change_me}
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5439}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./postgres/init:/docker-entrypoint-initdb.d:ro
+    command:
+      - "postgres"
+      - "-c"
+      - "shared_preload_libraries=pg_textsearch"
+      - "-c"
+      - "max_connections=100"
+      - "-c"
+      - "shared_buffers=256MB"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-evidence_os}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+
+  migrate:
+    build:
+      context: ../backend
+      dockerfile: ../deploy/backend/Dockerfile
+    image: evidence-os-backend:latest
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+asyncpg://evidence_app:${EVIDENCE_APP_PASSWORD:-evidence_app_dev}@postgres:5432/${POSTGRES_DB:-evidence_os}
+      OLLAMA_NO_CLOUD: "1"
+    command: ["alembic", "upgrade", "head"]
+    restart: "no"
+
+  api:
+    build:
+      context: ../backend
+      dockerfile: ../deploy/backend/Dockerfile
+    image: evidence-os-backend:latest
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      DATABASE_URL: postgresql+asyncpg://evidence_app:${EVIDENCE_APP_PASSWORD:-evidence_app_dev}@postgres:5432/${POSTGRES_DB:-evidence_os}
+      ANALYTICS_DATABASE_URL: postgresql+asyncpg://analytics_reader:${ANALYTICS_READER_PASSWORD:-analytics_reader_dev}@postgres:5432/${POSTGRES_DB:-evidence_os}
+      OLLAMA_BASE_URL: ${DOCKER_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_NO_CLOUD: "1"
+      DEFAULT_CHAT_MODEL: ${DEFAULT_CHAT_MODEL:-gemma4:e2b}
+      DEFAULT_VERIFIER_MODEL: ${DEFAULT_VERIFIER_MODEL:-qwen3.5:4b}
+      DEFAULT_EMBEDDING_MODEL: ${DEFAULT_EMBEDDING_MODEL:-qwen3-embedding:0.6b}
+      DEFAULT_RERANKER_MODEL: ${DEFAULT_RERANKER_MODEL:-hf.co/Mungert/Qwen3-Reranker-0.6B-GGUF:Q8_0}
+      DEFAULT_OCR_MODEL: ${DEFAULT_OCR_MODEL:-gemma4:e2b}
+      DEFAULT_SQL_MODEL: ${DEFAULT_SQL_MODEL:-gemma4:e2b}
+      SESSION_SECRET: ${SESSION_SECRET:-change-this-in-production-32-byte-secret-value}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080,http://localhost:5173,http://127.0.0.1:5173}
+      STORAGE_DIR: /data/uploads
+    volumes:
+      - uploads:/data/uploads
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/live', timeout=3)\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    deploy:
+      resources:
+        limits:
+          memory: 1536M
+
+  worker:
+    build:
+      context: ../backend
+      dockerfile: ../deploy/backend/Dockerfile
+    image: evidence-os-backend:latest
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      DATABASE_URL: postgresql+asyncpg://evidence_app:${EVIDENCE_APP_PASSWORD:-evidence_app_dev}@postgres:5432/${POSTGRES_DB:-evidence_os}
+      ANALYTICS_DATABASE_URL: postgresql+asyncpg://analytics_reader:${ANALYTICS_READER_PASSWORD:-analytics_reader_dev}@postgres:5432/${POSTGRES_DB:-evidence_os}
+      OLLAMA_BASE_URL: ${DOCKER_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_NO_CLOUD: "1"
+      DEFAULT_CHAT_MODEL: ${DEFAULT_CHAT_MODEL:-gemma4:e2b}
+      DEFAULT_VERIFIER_MODEL: ${DEFAULT_VERIFIER_MODEL:-qwen3.5:4b}
+      DEFAULT_EMBEDDING_MODEL: ${DEFAULT_EMBEDDING_MODEL:-qwen3-embedding:0.6b}
+      DEFAULT_RERANKER_MODEL: ${DEFAULT_RERANKER_MODEL:-hf.co/Mungert/Qwen3-Reranker-0.6B-GGUF:Q8_0}
+      DEFAULT_OCR_MODEL: ${DEFAULT_OCR_MODEL:-gemma4:e2b}
+      DEFAULT_SQL_MODEL: ${DEFAULT_SQL_MODEL:-gemma4:e2b}
+      SESSION_SECRET: ${SESSION_SECRET:-change-this-in-production-32-byte-secret-value}
+      STORAGE_DIR: /data/uploads
+    volumes:
+      - uploads:/data/uploads
+    command: ["python", "-m", "app.jobs.worker"]
+    deploy:
+      resources:
+        limits:
+          memory: 1536M
+
+  proxy:
+    build:
+      context: ..
+      dockerfile: deploy/frontend/Dockerfile
+    image: evidence-os-proxy:latest
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/api/v1/health/live >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+
+  # Optional containerized Ollama for Linux/CPU hosts (on macOS, run native Ollama for Metal GPU)
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama-cpu", "ollama-nvidia"]
+    restart: unless-stopped
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_NUM_PARALLEL: ${OLLAMA_NUM_PARALLEL:-2}
+      OLLAMA_MAX_LOADED_MODELS: ${OLLAMA_MAX_LOADED_MODELS:-3}
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE:-15m}
+    volumes:
+      - ollama_models:/root/.ollama
+
+volumes:
+  pgdata:
+  uploads:
+  ollama_models:

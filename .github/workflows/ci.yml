@@ -1,0 +1,63 @@
+name: Evidence OS CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_DB: evidence_os
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres_ci_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install Python 3.12 & Backend Dependencies
+        working-directory: backend
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e ".[dev]"
+      - name: Lint & Typecheck Backend
+        working-directory: backend
+        run: |
+          .venv/bin/ruff check app tests
+          .venv/bin/mypy app
+      - name: Run Unit & SQL Layer-1 Security Tests
+        working-directory: backend
+        run: |
+          .venv/bin/pytest tests/unit/ tests/security/test_sql_security_12.py -k "not cross_workspace_access and not layer2 and not worker_crash" -v
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install, Typecheck, Test & Build Frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run typecheck
+          npm run test
+          npm run build
+      - name: Verify Three.js Not in Main Chat Bundle
+        working-directory: frontend
+        run: |
+          ! grep -l "WebGLRenderer" dist/assets/index-*.js
+

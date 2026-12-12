@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cf_01",
+    "doc_a": "remote_work_2025",
+    "doc_b": "handbook_addendum_2026",
+    "expected_class": "conflict",
+    "topic": "Home Office Stipend ($750 vs $1200)"
+  },
+  {
+    "id": "cf_02",
+    "doc_a": "incident_response_policy",
+    "doc_b": "security_contractor_standard",
+    "expected_class": "conflict",
+    "topic": "Internal Incident Reporting (24 hours vs 4 hours)"
+  },
+  {
+    "id": "cf_03",
+    "doc_a": "legacy_expense_2022",
+    "doc_b": "travel_expense_policy",
+    "expected_class": "superseded",
+    "topic": "Expired 2022 meal cap ($65) superseded by 2025 ($95)"
+  },
+  {
+    "id": "cf_04",
+    "doc_a": "leave_benefits_2025",
+    "doc_b": "leave_benefits_eu_2025",
+    "expected_class": "different_scope",
+    "topic": "US (10 days) vs EU (15 days) vacation carryover"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "sql_01",
+    "question": "What is the total spend_usd for Engineering across all regions?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE department = 'Engineering' LIMIT 10"
+  },
+  {
+    "id": "sql_02",
+    "question": "What is the average headcount for Engineering?",
+    "gold_sql_template": "SELECT ROUND(AVG(headcount)::numeric, 2) AS avg_hc FROM {view} WHERE department = 'Engineering' LIMIT 10"
+  },
+  {
+    "id": "sql_03",
+    "question": "What is the maximum spend_usd in a single quarter for Engineering?",
+    "gold_sql_template": "SELECT MAX(spend_usd) AS max_spend FROM {view} WHERE department = 'Engineering' LIMIT 10"
+  },
+  {
+    "id": "sql_04",
+    "question": "What is the total approved_budget_usd for Engineering in region US?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} WHERE department = 'Engineering' AND region = 'US' LIMIT 10"
+  },
+  {
+    "id": "sql_05",
+    "question": "How many rows exist for Engineering in Q4?",
+    "gold_sql_template": "SELECT COUNT(*) AS row_cnt FROM {view} WHERE department = 'Engineering' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_06",
+    "question": "What is the total spend_usd for Security across all regions?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE department = 'Security' LIMIT 10"
+  },
+  {
+    "id": "sql_07",
+    "question": "What is the average headcount for Security?",
+    "gold_sql_template": "SELECT ROUND(AVG(headcount)::numeric, 2) AS avg_hc FROM {view} WHERE department = 'Security' LIMIT 10"
+  },
+  {
+    "id": "sql_08",
+    "question": "What is the maximum spend_usd in a single quarter for Security?",
+    "gold_sql_template": "SELECT MAX(spend_usd) AS max_spend FROM {view} WHERE department = 'Security' LIMIT 10"
+  },
+  {
+    "id": "sql_09",
+    "question": "What is the total approved_budget_usd for Security in region US?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} WHERE department = 'Security' AND region = 'US' LIMIT 10"
+  },
+  {
+    "id": "sql_10",
+    "question": "How many rows exist for Security in Q4?",
+    "gold_sql_template": "SELECT COUNT(*) AS row_cnt FROM {view} WHERE department = 'Security' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_11",
+    "question": "What is the total spend_usd for Legal across all regions?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE department = 'Legal' LIMIT 10"
+  },
+  {
+    "id": "sql_12",
+    "question": "What is the average headcount for Legal?",
+    "gold_sql_template": "SELECT ROUND(AVG(headcount)::numeric, 2) AS avg_hc FROM {view} WHERE department = 'Legal' LIMIT 10"
+  },
+  {
+    "id": "sql_13",
+    "question": "What is the maximum spend_usd in a single quarter for Legal?",
+    "gold_sql_template": "SELECT MAX(spend_usd) AS max_spend FROM {view} WHERE department = 'Legal' LIMIT 10"
+  },
+  {
+    "id": "sql_14",
+    "question": "What is the total approved_budget_usd for Legal in region US?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} WHERE department = 'Legal' AND region = 'US' LIMIT 10"
+  },
+  {
+    "id": "sql_15",
+    "question": "How many rows exist for Legal in Q4?",
+    "gold_sql_template": "SELECT COUNT(*) AS row_cnt FROM {view} WHERE department = 'Legal' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_16",
+    "question": "What is the total spend_usd for Finance across all regions?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE department = 'Finance' LIMIT 10"
+  },
+  {
+    "id": "sql_17",
+    "question": "What is the average headcount for Finance?",
+    "gold_sql_template": "SELECT ROUND(AVG(headcount)::numeric, 2) AS avg_hc FROM {view} WHERE department = 'Finance' LIMIT 10"
+  },
+  {
+    "id": "sql_18",
+    "question": "What is the maximum spend_usd in a single quarter for Finance?",
+    "gold_sql_template": "SELECT MAX(spend_usd) AS max_spend FROM {view} WHERE department = 'Finance' LIMIT 10"
+  },
+  {
+    "id": "sql_19",
+    "question": "What is the total approved_budget_usd for Finance in region US?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} WHERE department = 'Finance' AND region = 'US' LIMIT 10"
+  },
+  {
+    "id": "sql_20",
+    "question": "How many rows exist for Finance in Q4?",
+    "gold_sql_template": "SELECT COUNT(*) AS row_cnt FROM {view} WHERE department = 'Finance' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_21",
+    "question": "What is the total spend_usd for People Ops across all regions?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE department = 'People Ops' LIMIT 10"
+  },
+  {
+    "id": "sql_22",
+    "question": "What is the average headcount for People Ops?",
+    "gold_sql_template": "SELECT ROUND(AVG(headcount)::numeric, 2) AS avg_hc FROM {view} WHERE department = 'People Ops' LIMIT 10"
+  },
+  {
+    "id": "sql_23",
+    "question": "What is the maximum spend_usd in a single quarter for People Ops?",
+    "gold_sql_template": "SELECT MAX(spend_usd) AS max_spend FROM {view} WHERE department = 'People Ops' LIMIT 10"
+  },
+  {
+    "id": "sql_24",
+    "question": "What is the total approved_budget_usd for People Ops in region US?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} WHERE department = 'People Ops' AND region = 'US' LIMIT 10"
+  },
+  {
+    "id": "sql_25",
+    "question": "How many rows exist for People Ops in Q4?",
+    "gold_sql_template": "SELECT COUNT(*) AS row_cnt FROM {view} WHERE department = 'People Ops' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_26",
+    "question": "What is the total spend_usd for Operations across all regions?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE department = 'Operations' LIMIT 10"
+  },
+  {
+    "id": "sql_27",
+    "question": "What is the average headcount for Operations?",
+    "gold_sql_template": "SELECT ROUND(AVG(headcount)::numeric, 2) AS avg_hc FROM {view} WHERE department = 'Operations' LIMIT 10"
+  },
+  {
+    "id": "sql_28",
+    "question": "What is the maximum spend_usd in a single quarter for Operations?",
+    "gold_sql_template": "SELECT MAX(spend_usd) AS max_spend FROM {view} WHERE department = 'Operations' LIMIT 10"
+  },
+  {
+    "id": "sql_29",
+    "question": "What is the total approved_budget_usd for Operations in region US?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} WHERE department = 'Operations' AND region = 'US' LIMIT 10"
+  },
+  {
+    "id": "sql_30",
+    "question": "How many rows exist for Operations in Q4?",
+    "gold_sql_template": "SELECT COUNT(*) AS row_cnt FROM {view} WHERE department = 'Operations' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_31",
+    "question": "What is the total spend_usd in region US during Q1?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'US' AND quarter = 'Q1' LIMIT 10"
+  },
+  {
+    "id": "sql_32",
+    "question": "What is the total headcount in region US during Q1?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'US' AND quarter = 'Q1' LIMIT 10"
+  },
+  {
+    "id": "sql_33",
+    "question": "What is the total spend_usd in region US during Q2?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'US' AND quarter = 'Q2' LIMIT 10"
+  },
+  {
+    "id": "sql_34",
+    "question": "What is the total headcount in region US during Q2?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'US' AND quarter = 'Q2' LIMIT 10"
+  },
+  {
+    "id": "sql_35",
+    "question": "What is the total spend_usd in region US during Q3?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'US' AND quarter = 'Q3' LIMIT 10"
+  },
+  {
+    "id": "sql_36",
+    "question": "What is the total headcount in region US during Q3?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'US' AND quarter = 'Q3' LIMIT 10"
+  },
+  {
+    "id": "sql_37",
+    "question": "What is the total spend_usd in region US during Q4?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'US' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_38",
+    "question": "What is the total headcount in region US during Q4?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'US' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_39",
+    "question": "What is the total spend_usd in region EU during Q1?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'EU' AND quarter = 'Q1' LIMIT 10"
+  },
+  {
+    "id": "sql_40",
+    "question": "What is the total headcount in region EU during Q1?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'EU' AND quarter = 'Q1' LIMIT 10"
+  },
+  {
+    "id": "sql_41",
+    "question": "What is the total spend_usd in region EU during Q2?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'EU' AND quarter = 'Q2' LIMIT 10"
+  },
+  {
+    "id": "sql_42",
+    "question": "What is the total headcount in region EU during Q2?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'EU' AND quarter = 'Q2' LIMIT 10"
+  },
+  {
+    "id": "sql_43",
+    "question": "What is the total spend_usd in region EU during Q3?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'EU' AND quarter = 'Q3' LIMIT 10"
+  },
+  {
+    "id": "sql_44",
+    "question": "What is the total headcount in region EU during Q3?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'EU' AND quarter = 'Q3' LIMIT 10"
+  },
+  {
+    "id": "sql_45",
+    "question": "What is the total spend_usd in region EU during Q4?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'EU' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_46",
+    "question": "What is the total headcount in region EU during Q4?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'EU' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_47",
+    "question": "What is the total spend_usd in region APAC during Q1?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'APAC' AND quarter = 'Q1' LIMIT 10"
+  },
+  {
+    "id": "sql_48",
+    "question": "What is the total headcount in region APAC during Q1?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'APAC' AND quarter = 'Q1' LIMIT 10"
+  },
+  {
+    "id": "sql_49",
+    "question": "What is the total spend_usd in region APAC during Q2?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'APAC' AND quarter = 'Q2' LIMIT 10"
+  },
+  {
+    "id": "sql_50",
+    "question": "What is the total headcount in region APAC during Q2?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'APAC' AND quarter = 'Q2' LIMIT 10"
+  },
+  {
+    "id": "sql_51",
+    "question": "What is the total spend_usd in region APAC during Q3?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'APAC' AND quarter = 'Q3' LIMIT 10"
+  },
+  {
+    "id": "sql_52",
+    "question": "What is the total headcount in region APAC during Q3?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'APAC' AND quarter = 'Q3' LIMIT 10"
+  },
+  {
+    "id": "sql_53",
+    "question": "What is the total spend_usd in region APAC during Q4?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} WHERE region = 'APAC' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_54",
+    "question": "What is the total headcount in region APAC during Q4?",
+    "gold_sql_template": "SELECT SUM(headcount) AS total_hc FROM {view} WHERE region = 'APAC' AND quarter = 'Q4' LIMIT 10"
+  },
+  {
+    "id": "sql_55",
+    "question": "What is the total spend_usd across the entire company?",
+    "gold_sql_template": "SELECT SUM(spend_usd) AS total_spend FROM {view} LIMIT 10"
+  },
+  {
+    "id": "sql_56",
+    "question": "What is the total approved_budget_usd across all departments?",
+    "gold_sql_template": "SELECT SUM(approved_budget_usd) AS total_budget FROM {view} LIMIT 10"
+  },
+  {
+    "id": "sql_57",
+    "question": "Which department has the highest total spend_usd?",
+    "gold_sql_template": "SELECT department, SUM(spend_usd) AS total_spend FROM {view} GROUP BY department ORDER BY total_spend DESC LIMIT 1"
+  },
+  {
+    "id": "sql_58",
+    "question": "Which region has the lowest total spend_usd?",
+    "gold_sql_template": "SELECT region, SUM(spend_usd) AS total_spend FROM {view} GROUP BY region ORDER BY total_spend ASC LIMIT 1"
+  },
+  {
+    "id": "sql_59",
+    "question": "What is the total spend_usd by quarter?",
+    "gold_sql_template": "SELECT quarter, SUM(spend_usd) AS total_spend FROM {view} GROUP BY quarter ORDER BY quarter ASC LIMIT 10"
+  },
+  {
+    "id": "sql_60",
+    "question": "How many total records are in the dataset?",
+    "gold_sql_template": "SELECT COUNT(*) AS cnt FROM {view} LIMIT 10"
+  }
+]

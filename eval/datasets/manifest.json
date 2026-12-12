@@ -1,0 +1,138 @@
+{
+  "fixture_notice": "Redistributable evaluation fixture corpus written specifically for Evidence OS benchmarking.",
+  "document_count": 14,
+  "question_count": 310,
+  "answerable_count": 246,
+  "unanswerable_count": 64,
+  "tuning_count": 104,
+  "test_count": 206,
+  "sql_question_count": 60,
+  "documents": [
+    {
+      "slug": "remote_work_2025",
+      "title": "Remote Work and Stipend Policy 2025",
+      "file": "fixtures/remote_work_2025.md",
+      "department": "People Ops",
+      "jurisdiction": "Global",
+      "effective_date": "2025-01-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "handbook_addendum_2026",
+      "title": "Global Employee Handbook Addendum 2026",
+      "file": "fixtures/handbook_addendum_2026.md",
+      "department": "People Ops",
+      "jurisdiction": "Global",
+      "effective_date": "2026-01-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "incident_response_policy",
+      "title": "Information Security Incident Response Policy",
+      "file": "fixtures/incident_response_policy.md",
+      "department": "Security",
+      "jurisdiction": "Global",
+      "effective_date": "2025-03-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "security_contractor_standard",
+      "title": "Third-Party Security Reporting Standard",
+      "file": "fixtures/security_contractor_standard.md",
+      "department": "Security",
+      "jurisdiction": "Global",
+      "effective_date": "2025-06-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "data_retention_2025",
+      "title": "Enterprise Data Retention and Archival Schedule",
+      "file": "fixtures/data_retention_2025.md",
+      "department": "Legal",
+      "jurisdiction": "Global",
+      "effective_date": "2025-01-15",
+      "expiry_date": null
+    },
+    {
+      "slug": "travel_expense_policy",
+      "title": "Corporate Travel and Expense Policy",
+      "file": "fixtures/travel_expense_policy.md",
+      "department": "Finance",
+      "jurisdiction": "Global",
+      "effective_date": "2025-02-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "procurement_policy",
+      "title": "Vendor Procurement and Signing Authority Policy",
+      "file": "fixtures/procurement_policy.md",
+      "department": "Finance",
+      "jurisdiction": "Global",
+      "effective_date": "2025-04-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "leave_benefits_2025",
+      "title": "Paid Leave and Parental Benefits Policy",
+      "file": "fixtures/leave_benefits_2025.md",
+      "department": "People Ops",
+      "jurisdiction": "US",
+      "effective_date": "2025-01-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "leave_benefits_eu_2025",
+      "title": "European Union Paid Leave Policy",
+      "file": "fixtures/leave_benefits_eu_2025.md",
+      "department": "People Ops",
+      "jurisdiction": "EU",
+      "effective_date": "2025-01-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "legacy_expense_2022",
+      "title": "Legacy Travel Expense Policy 2022 (Expired)",
+      "file": "fixtures/legacy_expense_2022.md",
+      "department": "Finance",
+      "jurisdiction": "Global",
+      "effective_date": "2022-01-01",
+      "expiry_date": "2024-12-31"
+    },
+    {
+      "slug": "code_of_conduct",
+      "title": "Global Code of Business Conduct and Ethics",
+      "file": "fixtures/code_of_conduct.md",
+      "department": "Legal",
+      "jurisdiction": "Global",
+      "effective_date": "2025-01-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "ai_acceptable_use",
+      "title": "Enterprise AI and Model Governance Policy",
+      "file": "fixtures/ai_acceptable_use.md",
+      "department": "Security",
+      "jurisdiction": "Global",
+      "effective_date": "2025-05-01",
+      "expiry_date": null
+    },
+    {
+      "slug": "access_control_standard",
+      "title": "Identity and Access Management Standard",
+      "file": "fixtures/access_control_standard.md",
+      "department": "Security",
+      "jurisdiction": "Global",
+      "effective_date": "2025-01-10",
+      "expiry_date": null
+    },
+    {
+      "slug": "cloud_backup_policy",
+      "title": "Business Continuity and Backup Recovery Standard",
+      "file": "fixtures/cloud_backup_policy.md",
+      "department": "Infrastructure",
+      "jurisdiction": "Global",
+      "effective_date": "2025-02-15",
+      "expiry_date": null
+    }
+  ]
+}
